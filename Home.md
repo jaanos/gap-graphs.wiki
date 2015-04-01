@@ -8,8 +8,8 @@ Here we list the functions (and some constants) that the package provides, file 
 
 ### `AuxiliaryFunctions.gap`
 
-* [[ClassicalConicProjectivePlane(q)|ClassicalConicProjectivePlane]]
-* [[NonclassicalConicProjectivePlane(q)|NonclassicalConicProjectivePlane]]
+* [[ClassicalConicProjectivePlane]]
+* [[NonclassicalConicProjectivePlane]]
 
 ### `GeneralConstructions.gap`
 
